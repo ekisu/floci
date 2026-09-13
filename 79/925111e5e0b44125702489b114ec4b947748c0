@@ -1,0 +1,19 @@
+compatibility-tests/sdk-test-python/tests/test_eventbridge_target_metadata.py
+  s_dc35869ef4baf1::t_e9c986f5c97082 61-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "79925111e5e0b44125702489b114ec4b947748c0",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
