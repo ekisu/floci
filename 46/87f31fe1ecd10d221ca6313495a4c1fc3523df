@@ -1,0 +1,27 @@
+compatibility-tests/sdk-test-python/tests/test_lambda_event_source_filter.py
+  s_dc35869ef4baf1::t_4ba617318d56bd 1-91
+docs/services/lambda.md
+  s_dc35869ef4baf1::t_81bd462061f952 22
+src/main/java/io/github/hectorvent/floci/services/lambda/LambdaController.java
+  s_dc35869ef4baf1::t_b4e908bb6f33dc 311-313
+src/main/java/io/github/hectorvent/floci/services/lambda/LambdaService.java
+  s_dc35869ef4baf1::t_ebc5df8f586cb0 1733-1734,1739-1746,1748
+src/test/java/io/github/hectorvent/floci/services/lambda/LambdaServiceTest.java
+  s_dc35869ef4baf1::t_5b3c2e6c03e380 76-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4687f31fe1ecd10d221ca6313495a4c1fc3523df",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
