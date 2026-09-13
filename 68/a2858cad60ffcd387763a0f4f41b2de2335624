@@ -1,0 +1,35 @@
+src/main/java/io/github/hectorvent/floci/services/sns/SnsService.java
+  s_dc35869ef4baf1::t_1b2b055cd7acd9 1371
+src/main/java/io/github/hectorvent/floci/services/cloudformation/provisioners/SqsCfnProvisioner.java
+  s_dc35869ef4baf1::t_c79a3b11069016 111,114,258-262
+  s_dc35869ef4baf1::t_1b2b055cd7acd9 105-110,112-113,115-118
+  s_dc35869ef4baf1::t_d96d34cc1928c8 263-264
+src/test/java/io/github/hectorvent/floci/services/cloudformation/provisioners/SqsCfnProvisionerTest.java
+  s_dc35869ef4baf1::t_1b2b055cd7acd9 128-164,166-169
+  s_dc35869ef4baf1::t_63a58306567765 165
+docs/services/sqs.md
+  s_dc35869ef4baf1::t_1b2b055cd7acd9 95-104
+compatibility-tests/sdk-test-python/tests/test_cfn_sqs_delay.py
+  s_dc35869ef4baf1::t_dfa1c458c2dd5e 1-65,71-178
+  s_dc35869ef4baf1::t_19be819ba24c88 66-70
+src/main/java/io/github/hectorvent/floci/services/eventbridge/EventBridgeInvoker.java
+  s_dc35869ef4baf1::t_1b2b055cd7acd9 106
+src/test/java/io/github/hectorvent/floci/services/eventbridge/EventBridgeInvokerTest.java
+  s_dc35869ef4baf1::t_63a58306567765 168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "68a2858cad60ffcd387763a0f4f41b2de2335624",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
