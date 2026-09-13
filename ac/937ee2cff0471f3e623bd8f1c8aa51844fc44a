@@ -1,0 +1,25 @@
+src/test/java/io/github/hectorvent/floci/services/cognito/CognitoLambdaTriggersTest.java
+  s_dc35869ef4baf1::t_856b489b20f1ac 634,656-659,663-677,680
+  s_dc35869ef4baf1::t_850a427f13628c 678,682-739
+  s_dc35869ef4baf1::t_3c86f80d28e5e6 679,681
+src/main/java/io/github/hectorvent/floci/services/cognito/CognitoAuthFlowHandler.java
+  s_dc35869ef4baf1::t_e3d94bbb04a450 466-473
+docs/services/cognito.md
+  s_dc35869ef4baf1::t_e9a4054dbf7371 8-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ac937ee2cff0471f3e623bd8f1c8aa51844fc44a",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
