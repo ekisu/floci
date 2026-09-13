@@ -1,0 +1,28 @@
+src/main/java/io/github/hectorvent/floci/services/cloudformation/provisioners/SqsCfnProvisioner.java
+  s_dc35869ef4baf1::t_19406dc0f30ea9 4-5,15-17,21,29-33,50,60-77,164-179,181-229,236-310
+  s_dc35869ef4baf1::t_5f7deeca765f43 180,230-235
+compatibility-tests/sdk-test-python/tests/test_cfn_sqs_queue_policy.py
+  s_dc35869ef4baf1::t_d96c865c2b3880 1-169
+src/test/java/io/github/hectorvent/floci/services/cloudformation/provisioners/SqsCfnProvisionerTest.java
+  s_dc35869ef4baf1::t_4a77076943f1c6 28,433-434
+  s_dc35869ef4baf1::t_5f7deeca765f43 15,27,53-61,308-309,311-312,318,321,331-334,337-432,435-475
+docs/services/sqs.md
+  s_dc35869ef4baf1::t_b6c551424a04f2 95,109
+  s_dc35869ef4baf1::t_5f7deeca765f43 96-108,170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e67efdf0e73a5edb5d8588caf0f647d76d65702c",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
