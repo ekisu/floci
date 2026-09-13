@@ -1,0 +1,19 @@
+src/main/java/io/github/hectorvent/floci/services/appsync/graphql/auth/CredentialClassifier.java
+  s_dc35869ef4baf1::t_652cb1457f97b6 5,12,81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4607962cf867fd52f9cb8dc164334d51e5f00f76",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
