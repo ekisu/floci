@@ -1,0 +1,20 @@
+src/test/java/io/github/hectorvent/floci/services/appsync/AppSyncResolverExecutionIntegrationTest.java
+  s_dc35869ef4baf1::t_d02ca7897bd2c4 1-72,74-293
+  s_dc35869ef4baf1::t_175c4e7d729e5b 73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "552b40a79fb342aea1e09e15a1ec1099275a2492",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
