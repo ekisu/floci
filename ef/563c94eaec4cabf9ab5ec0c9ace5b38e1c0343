@@ -1,0 +1,30 @@
+src/main/java/io/github/hectorvent/floci/services/cognito/CognitoService.java
+  s_dc35869ef4baf1::t_c5df1f585f6217 2621-2678
+src/test/java/io/github/hectorvent/floci/services/appsync/graphql/auth/CredentialClassifierTest.java
+  s_dc35869ef4baf1::t_71de8f7825eeee 42-57
+src/main/java/io/github/hectorvent/floci/services/appsync/graphql/auth/CredentialClassifier.java
+  s_dc35869ef4baf1::t_71de8f7825eeee 3-6,11,29,65-80
+  s_dc35869ef4baf1::t_5c7489f289e25a 81-82
+src/test/java/io/github/hectorvent/floci/services/cognito/CognitoServiceTest.java
+  s_dc35869ef4baf1::t_71de8f7825eeee 2449
+src/test/java/io/github/hectorvent/floci/services/cognito/CognitoAppSyncTokenTest.java
+  s_dc35869ef4baf1::t_6c667716fa99ca 1-142
+src/main/java/io/github/hectorvent/floci/services/appsync/graphql/auth/CognitoAuthValidator.java
+  s_dc35869ef4baf1::t_c5df1f585f6217 3-4,18,21,24-28,34-44,81-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ef563c94eaec4cabf9ab5ec0c9ace5b38e1c0343",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
