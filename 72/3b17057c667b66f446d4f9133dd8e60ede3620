@@ -1,0 +1,39 @@
+src/main/java/io/github/hectorvent/floci/services/cloudformation/provisioners/AppSyncCfnProvisioner.java
+  s_dc35869ef4baf1::t_5b4ab05a689849 1-134,139-376,379-420
+  s_dc35869ef4baf1::t_d79dd187b9aa0f 377-378
+  s_dc35869ef4baf1::t_f52cd5cfa1e5c5 135-138
+src/test/java/io/github/hectorvent/floci/services/cloudformation/provisioners/AppSyncCfnProvisionerTest.java
+  s_dc35869ef4baf1::t_d79dd187b9aa0f 211-213
+  s_dc35869ef4baf1::t_b04b4d0de0ac1f 1-210,214-233
+docs/services/appsync.md
+  s_dc35869ef4baf1::t_d79dd187b9aa0f 8-17
+src/test/java/io/github/hectorvent/floci/services/cloudformation/CfnProvisionerFixtureTest.java
+  s_dc35869ef4baf1::t_f52cd5cfa1e5c5 38,42
+src/test/java/io/github/hectorvent/floci/services/cloudformation/AppSyncCfnIntegrationTest.java
+  s_dc35869ef4baf1::t_a22b3dd67fefea 92-101,114-117,121
+  s_dc35869ef4baf1::t_b5b48271648711 1-91,102-113,118-120,122-160
+tools/docs/cfn_resource_types.yaml
+  s_dc35869ef4baf1::t_f52cd5cfa1e5c5 33,92,103
+docs/services/cloudformation.md
+  s_dc35869ef4baf1::t_55f9d33544a9c6 89
+src/test/resources/cloudformation/getatt-attribute-gaps.tsv
+  s_dc35869ef4baf1::t_aa5b58391cb182 1
+src/test/resources/cloudformation/supported-resource-types.tsv
+  s_dc35869ef4baf1::t_acad0c40590986 19-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "723b17057c667b66f446d4f9133dd8e60ede3620",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
