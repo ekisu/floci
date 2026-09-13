@@ -1,0 +1,33 @@
+src/main/java/io/github/hectorvent/floci/services/cloudformation/CloudFormationResourceProvisioner.java
+  s_dc35869ef4baf1::t_7d8e85fcb7c38b 3385
+src/main/java/io/github/hectorvent/floci/services/eventbridge/model/RetryPolicy.java
+  s_dc35869ef4baf1::t_7d8e85fcb7c38b 1-54
+src/test/java/io/github/hectorvent/floci/services/eventbridge/EventBridgeTargetMetadataTest.java
+  s_dc35869ef4baf1::t_5abb5775350d1b 1-73
+src/test/java/io/github/hectorvent/floci/services/eventbridge/EventBridgeTargetMetadataIntegrationTest.java
+  s_dc35869ef4baf1::t_5abb5775350d1b 1-65
+src/main/java/io/github/hectorvent/floci/services/eventbridge/model/Target.java
+  s_dc35869ef4baf1::t_7d8e85fcb7c38b 4-6,21-23,57-105
+src/main/java/io/github/hectorvent/floci/services/eventbridge/model/DeadLetterConfig.java
+  s_dc35869ef4baf1::t_7d8e85fcb7c38b 1-35
+src/main/java/io/github/hectorvent/floci/services/eventbridge/EventBridgeHandler.java
+  s_dc35869ef4baf1::t_7d8e85fcb7c38b 226,281
+docs/services/eventbridge.md
+  s_dc35869ef4baf1::t_ff739271fd3d4f 167-169,177-179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2e35410446c9d2fdd493c2f21d9a84b6d1259411",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
