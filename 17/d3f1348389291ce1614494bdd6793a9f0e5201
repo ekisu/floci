@@ -1,0 +1,35 @@
+docs/services/appsync.md
+  s_dc35869ef4baf1::t_127b59df4a5d8f 180,184,187-188,205,217-228,241,250-251,301-302
+src/main/java/io/github/hectorvent/floci/services/appsync/graphql/AppSyncErrorFormatter.java
+  s_dc35869ef4baf1::t_b2fc352f70249c 78-82
+src/main/java/io/github/hectorvent/floci/services/appsync/graphql/AppSyncExecutionController.java
+  s_dc35869ef4baf1::t_40f47df129abcc 114,240,246-253
+src/main/java/io/github/hectorvent/floci/services/appsync/graphql/AppSyncResolverExecutor.java
+  s_dc35869ef4baf1::t_3e890bc11e7ead 1-264
+src/main/java/io/github/hectorvent/floci/services/appsync/graphql/AppSyncVtlContext.java
+  s_dc35869ef4baf1::t_e8220101d8e16b 54
+src/main/java/io/github/hectorvent/floci/services/appsync/graphql/AppSyncVtlEngine.java
+  s_dc35869ef4baf1::t_336d68b495c63c 58
+src/main/java/io/github/hectorvent/floci/services/appsync/graphql/AppSyncVtlResult.java
+  s_dc35869ef4baf1::t_21fb07393d6c34 11-12,14-17
+src/main/java/io/github/hectorvent/floci/services/appsync/graphql/SchemaRegistry.java
+  s_dc35869ef4baf1::t_71f69dcb828a18 22,25,29-34,37,42-44
+src/test/java/io/github/hectorvent/floci/services/appsync/graphql/AppSyncResolverExecutorTest.java
+  s_dc35869ef4baf1::t_fd60aa8f179efd 1-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "17d3f1348389291ce1614494bdd6793a9f0e5201",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
