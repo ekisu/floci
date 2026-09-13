@@ -1,0 +1,21 @@
+src/main/java/io/github/hectorvent/floci/services/lambda/launcher/ImageResolver.java
+  s_dc35869ef4baf1::t_aaf996ce1ddd6e 36
+src/test/java/io/github/hectorvent/floci/services/lambda/launcher/ImageResolverTest.java
+  s_dc35869ef4baf1::t_5eb3930782b7c7 18-23,61,63-64,102,138,177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "db65e66d08724cd208fbe32f889e7c48f6fd72e8",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
