@@ -1,0 +1,19 @@
+compatibility-tests/sdk-test-python/tests/test_cfn_sqs_queue_policy.py
+  s_dc35869ef4baf1::t_dd90c821966dcd 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "53be1b8d414f4085bac517dc567bc2e0d8bbeb0f",
+  "prompts": {},
+  "sessions": {
+    "s_dc35869ef4baf1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0992e-e369-7d01-b42b-60352dc19edd",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
