@@ -1,0 +1,24 @@
+src/test/java/io/floci/aws/services/appsync/graphql/resolver/AppSyncResolverExecutorTest.java
+  s_8d485f0d6514b7::t_2a2c78a0ffa905 1321-1322,1326,1334-1337
+docs/services/appsync.md
+  s_8d485f0d6514b7::t_7d9a1bfff318da 388-389
+  s_8d485f0d6514b7::t_61dca4aba50ed6 379-380,393
+src/main/java/io/floci/aws/services/appsync/graphql/resolver/AppSyncResolverExecutor.java
+  s_8d485f0d6514b7::t_a2b890ee1abe27 381-393
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e66024367634b54fe716d0dcbdfce63b5c2850ec",
+  "prompts": {},
+  "sessions": {
+    "s_8d485f0d6514b7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6bccf2dbffemVd4oGh7GrS1cl",
+        "model": "unknown"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
