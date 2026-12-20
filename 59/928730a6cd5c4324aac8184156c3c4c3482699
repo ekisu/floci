@@ -1,0 +1,51 @@
+src/test/java/io/floci/aws/services/appsync/AppSyncJsResolverDockerNightlyIntegrationTest.java
+  s_0880ebe2dbfd4b::t_9980a755ec1667 613,639,642-643
+  s_0880ebe2dbfd4b::t_0c46d33e59260e 51-52,603-612,614-638,640-641
+  s_0880ebe2dbfd4b::t_c7abc999ce1f91 644-645
+src/main/java/io/floci/aws/services/appsync/graphql/resolver/AppSyncResolverExecutor.java
+  s_0880ebe2dbfd4b::t_77e6c93eac8f10 685
+src/main/java/io/floci/aws/services/appsync/graphql/resolver/ResolverInvocation.java
+  s_0880ebe2dbfd4b::t_77e6c93eac8f10 14,19
+  s_0880ebe2dbfd4b::t_beabd07e943cd8 9-10
+docs/services/appsync.md
+  s_0880ebe2dbfd4b::t_4ae64a4f7cf0ed 457-463
+src/main/java/io/floci/aws/services/appsync/graphql/AppSyncExecutionController.java
+  s_0880ebe2dbfd4b::t_77e6c93eac8f10 186,219-220,230-231,239,413-420
+  s_0880ebe2dbfd4b::t_fd33dc934f5781 412
+  s_24563b218e79d9::t_2171a2cadc3032 421-422
+src/test/java/io/floci/aws/services/appsync/graphql/resolver/AppSyncResolverExecutorTest.java
+  s_0880ebe2dbfd4b::t_77e6c93eac8f10 187
+src/test/java/io/floci/aws/services/appsync/graphql/resolver/ResolverCallbackScopeIntegrationTest.java
+  s_0880ebe2dbfd4b::t_beabd07e943cd8 20,53,61,73-74
+  s_0880ebe2dbfd4b::t_77e6c93eac8f10 65-66,83-84
+src/test/java/io/floci/aws/services/appsync/graphql/resolver/ResolverCallbackResourceTest.java
+  s_0880ebe2dbfd4b::t_77e6c93eac8f10 41-42,108
+src/main/java/io/floci/aws/services/appsync/graphql/resolver/ResolverCallbackSessions.java
+  s_0880ebe2dbfd4b::t_77e6c93eac8f10 30,43,47,55,82-85,103-104,108
+src/main/java/io/floci/aws/services/appsync/graphql/resolver/ResolverCallbackResource.java
+  s_0880ebe2dbfd4b::t_77e6c93eac8f10 128-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "59928730a6cd5c4324aac8184156c3c4c3482699",
+  "prompts": {},
+  "sessions": {
+    "s_0880ebe2dbfd4b": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6bcd11a2ffeONNaLMeuVcaNmb",
+        "model": "unknown"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    },
+    "s_24563b218e79d9": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6bccf2faffeBjdxzk3NwfCslB",
+        "model": "unknown"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
