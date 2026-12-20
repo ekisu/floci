@@ -1,0 +1,38 @@
+src/test/java/io/floci/aws/services/appsync/graphql/resolver/AppSyncResolverExecutorTest.java
+  s_8d485f0d6514b7::t_e4b750998b7b02 25,488-490,496,500,513,561-599,616-618,625,627,636,936-953,1320-1322,1326
+  s_8d485f0d6514b7::t_ff838d2c79069e 955-958,963-965,972,995-997,1003,1005
+  s_68be61108523ac::t_f089af05e3cc84 954
+docs/services/appsync.md
+  s_8d485f0d6514b7::t_209b51127ef780 287,366-380,388-389
+  s_8d485f0d6514b7::t_324db21a1c2fc7 240,398-400,405,415-416,468-469,471
+src/main/java/io/floci/aws/services/appsync/graphql/resolver/AppSyncResolverExecutor.java
+  s_8d485f0d6514b7::t_fd22867f4ef60b 41,48-49,64-65,209-220,223-226,259,374-377,381-388,397
+src/test/java/io/floci/aws/services/appsync/AppSyncExecutionIntegrationTest.java
+  s_8d485f0d6514b7::t_3ebbb4ffb31799 7-8,13,18-20,249-287,290-292
+  s_8d485f0d6514b7::t_ff838d2c79069e 288-289
+  s_68be61108523ac::t_8b743e663dd624 293
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0b199eb6771f6383747e0bdae4235efaebecc86e",
+  "prompts": {},
+  "sessions": {
+    "s_68be61108523ac": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d74bfa351ffeB0xNHFI4Ws0drh",
+        "model": "unknown"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    },
+    "s_8d485f0d6514b7": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6bccf2dbffemVd4oGh7GrS1cl",
+        "model": "unknown"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
