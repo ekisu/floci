@@ -1,0 +1,29 @@
+docs/services/cloudformation.md
+  s_629f39988fc6cc::t_7620ba29b907ed 589-590
+src/main/java/io/floci/aws/services/cloudformation/provisioners/LambdaCfnProvisioner.java
+  s_629f39988fc6cc::t_6cea8c7608fe73 124-128,149-152
+src/main/java/io/floci/aws/services/lambda/LambdaService.java
+  s_629f39988fc6cc::t_1b6a2b4fb333b4 263,798-823
+src/test/java/io/floci/aws/services/cloudformation/CloudFormationFunctionOwnershipIntegrationTest.java
+  s_629f39988fc6cc::t_2fcf91afb84a9e 1-96
+src/test/java/io/floci/aws/services/cloudformation/provisioners/LambdaCfnProvisionerTest.java
+  s_629f39988fc6cc::t_b9cb3131b0dc88 156,161-162,164-165
+src/test/java/io/floci/aws/services/lambda/LambdaServiceTest.java
+  s_629f39988fc6cc::t_7580d9953437fb 2726-2755
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "07788bb1e096f18a38409a8cc1380a19b2263195",
+  "prompts": {},
+  "sessions": {
+    "s_629f39988fc6cc": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d651740f5ffeIfFBDiYTvpKrzw",
+        "model": "unknown"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
