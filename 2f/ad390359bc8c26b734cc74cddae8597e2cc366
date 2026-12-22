@@ -1,0 +1,37 @@
+docs/services/cloudformation.md
+  s_629f39988fc6cc::t_73051b5f2257fc 1423-1429
+src/main/java/io/floci/aws/services/cloudformation/CloudFormationService.java
+  s_5914950e21e5be::t_71e676305bb90c 112,1445,3315-3316,3329-3355,3357-3359,3361-3364,3367-3376,3383,3396,3398-3399,3402-3468,3478,3536,3568-3570,3573-3575,6675,6685,6704-6719,6762-6763,6806
+src/main/java/io/floci/aws/services/cloudformation/provisioners/CfnResourceDispatcher.java
+  s_629f39988fc6cc::t_5b988332276545 64-67
+src/main/java/io/floci/aws/services/cloudformation/provisioners/CfnResourceProvisioner.java
+  s_629f39988fc6cc::t_22bdb4bd85e648 30-34
+src/main/java/io/floci/aws/services/cloudformation/provisioners/LambdaCfnProvisioner.java
+  s_629f39988fc6cc::t_d9c1f6cf6633be 90-94
+src/test/java/io/floci/aws/services/cloudformation/CloudFormationParallelCreateServiceTest.java
+  s_629f39988fc6cc::t_5c8bb521ab3d53 1-292
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2fad390359bc8c26b734cc74cddae8597e2cc366",
+  "prompts": {},
+  "sessions": {
+    "s_5914950e21e5be": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d6032c565ffetlUBybToFA5U3D",
+        "model": "unknown"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    },
+    "s_629f39988fc6cc": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d651740f5ffeIfFBDiYTvpKrzw",
+        "model": "unknown"
+      },
+      "human_author": "Ramon Dantas <ramon.dantas@facio.com>"
+    }
+  }
+}
